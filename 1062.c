@@ -2,7 +2,7 @@
 Disciplina  : Algortimo e Estrutura de Dados 2026S1
 Nome        : Eduardo Ribeiro de Oliveira
 Linguagem   : C
-Problema    : https://judge.beecrowd.com/pt/problems/view/<<numeroDoProblema>>
+Problema    : https://judge.beecrowd.com/pt/problems/view/1062
 Data        : 07/12/2026
 Objetivo    : Verifica se uma sequência de vagões é possível usando uma pilha.
 Dificuldade : utilizar as funcoes para utilizar a logica de pilha para fazer o transporte dos vagoes
