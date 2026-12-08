@@ -2,7 +2,7 @@
 Disciplina  : Algortimo e Estrutura de Dados 2026S1
 Nome        : Eduardo Ribeiro de Oliveira
 Linguagem   : C
-Problema    : https://judge.beecrowd.com/pt/problems/view/<<numeroDoProblema>>
+Problema    : https://judge.beecrowd.com/pt/problems/view/1200
 Data        : 07/12/2026
 Objetivo    : Implementa uma árvore binária de busca com inserção, busca e percursos.
 Dificuldade : O espaço que tinha no começo da impressao posfixa, infixa, prefixa.
