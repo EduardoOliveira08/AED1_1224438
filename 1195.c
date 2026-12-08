@@ -2,7 +2,7 @@
 Disciplina  : Algortimo e Estrutura de Dados 2026S1
 Nome        : Eduardo Ribeiro de Oliveira
 Linguagem   : C
-Problema    : https://judge.beecrowd.com/pt/problems/view/<<numeroDoProblema>>
+Problema    : https://judge.beecrowd.com/pt/problems/view/1195
 Data        : 07/12/2026
 Objetivo    : Constrói uma árvore binária de busca e organiza em pré-ordem, em ordem e pós-ordem
 Dificuldade : Não se apresentou dificuldades.
