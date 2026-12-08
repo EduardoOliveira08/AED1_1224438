@@ -4,7 +4,7 @@ Nome        : Eduardo Ribeiro de Oliveira
 Linguagem   : C
 Problema    : https://judge.beecrowd.com/pt/problems/view/2448
 Data        : 07/12/2026
-Objetivo    : Calcula a distância total percorrida entre elementos de um vetor ordenado..
+Objetivo    : Calcula a distância total percorrida entre elementos de um vetor ordenado.
 Dificuldade : Fazer a busca numa forma iterativa
 Uso de IA   : Nesse código não usei.
 -------------------------------------------------------------------------- */
